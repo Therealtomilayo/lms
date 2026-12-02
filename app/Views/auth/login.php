@@ -22,8 +22,18 @@ $this->layout('layouts/auth', [
         
         <!-- Multi-Layer Vignette & Brand Gradient Overlay -->
         <div class="absolute inset-0 bg-gradient-to-t from-[#2A0B14] via-[#5F2234]/85 to-[#1C2A39]/80"></div>
-        <div class="absolute -top-24 -left-24 w-72 h-72 rounded-full bg-rose-500/20 blur-3xl pointer-events-none"></div>
-        <div class="absolute -bottom-24 -right-24 w-72 h-72 rounded-full bg-amber-500/10 blur-3xl pointer-events-none"></div>
+        <div class="auth-orb absolute -top-24 -left-24 w-72 h-72 rounded-full bg-rose-500/20 blur-3xl pointer-events-none"></div>
+        <div class="auth-orb absolute -bottom-24 -right-24 w-72 h-72 rounded-full bg-amber-500/10 blur-3xl pointer-events-none" style="animation-delay:-6s;"></div>
+
+        <!-- Calm Atmospheric Dust / Light Motes -->
+        <div class="absolute inset-0 pointer-events-none overflow-hidden" aria-hidden="true">
+            <span class="auth-mote" style="left:14%; bottom:16%; width:4px; height:4px; background:rgba(255,255,255,0.32); animation-duration:13s;"></span>
+            <span class="auth-mote" style="left:36%; bottom:28%; width:6px; height:6px; background:rgba(251,191,36,0.22); animation-duration:17s; animation-delay:-4s;"></span>
+            <span class="auth-mote" style="left:64%; bottom:20%; width:5px; height:5px; background:rgba(244,114,182,0.25); animation-duration:15s; animation-delay:-8s;"></span>
+            <span class="auth-mote" style="left:80%; bottom:42%; width:4px; height:4px; background:rgba(255,255,255,0.28); animation-duration:19s; animation-delay:-2s;"></span>
+            <span class="auth-mote" style="left:26%; top:26%; width:5px; height:5px; background:rgba(12,157,213,0.24); animation-duration:21s; animation-delay:-11s;"></span>
+            <span class="auth-mote" style="left:72%; top:22%; width:3px; height:3px; background:rgba(255,255,255,0.30); animation-duration:14s; animation-delay:-6s;"></span>
+        </div>
 
         <!-- Top Brand Crest & Header -->
         <div class="relative z-10">
@@ -66,12 +76,12 @@ $this->layout('layouts/auth', [
         </div>
 
         <!-- Bottom Security / Verification Badge -->
-        <div class="relative z-10 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-white/70">
+        <div class="relative z-10 pt-4 border-t border-white/15 flex items-center justify-between text-xs text-white/80">
             <div class="flex items-center gap-2">
-                <svg class="size-3.5 text-pink-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+                <svg class="size-3.5 text-[#0C9DD5]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
                 <span>Institutional Portal</span>
             </div>
-            <span class="text-[11px] text-white/50">Mabushi, Abuja</span>
+            <span class="text-[11px] text-white/75">Mabushi, Abuja</span>
         </div>
     </div>
 
@@ -230,7 +240,7 @@ $this->layout('layouts/auth', [
         </div>
 
         <!-- Secondary Bottom Links -->
-        <div class="mt-6 flex items-center justify-between text-xs text-slate-400">
+        <div class="mt-6 flex items-center justify-between text-xs text-slate-500">
             <a href="/" class="hover:text-slate-600 transition-colors inline-flex items-center gap-1">
                 <svg class="size-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
                 <span>Return to main site</span>

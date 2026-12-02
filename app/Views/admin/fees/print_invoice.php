@@ -54,7 +54,7 @@
                         <h1 class="text-2xl font-black tracking-tight text-slate-900 uppercase">Claret International School</h1>
                         <p class="text-xs font-semibold text-slate-600">Motto: Discipline, Integrity &amp; Ardour</p>
                         <p class="text-[11px] text-slate-500 max-w-sm mt-0.5">Plot 700, Gitto Street, Mabushi, Abuja, Federal Capital Territory, 900104, Nigeria</p>
-                        <p class="text-[11px] text-slate-400">bursary@claret.edu &bull; https://lms.test</p>
+                        <p class="text-[11px] text-slate-400">bursary@claret.edu &bull; <?= e(app_url()) ?></p>
                     </div>
                 </div>
                 <div class="text-center sm:text-right">
@@ -173,7 +173,7 @@
         <div class="border-t border-slate-200 pt-6 mt-6 flex items-end justify-between text-xs text-slate-500">
             <div>
                 <p class="font-bold text-slate-700">Payment Instructions:</p>
-                <p class="text-[11px] text-slate-500 mt-0.5">Online card &amp; transfer payments can be completed via the Parent Portal at <span class="font-mono">https://lms.test/parent/fees</span>.</p>
+                <p class="text-[11px] text-slate-500 mt-0.5">Online card &amp; transfer payments can be completed via the Parent Portal at <span class="font-mono"><?= e(app_url('/parent/fees')) ?></span>.</p>
                 <p class="text-[11px] text-slate-500">For direct bank deposits, present teller slip to the Bursary Unit.</p>
             </div>
             <div class="text-center">

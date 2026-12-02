@@ -43,7 +43,7 @@
   "@type": "EducationalOrganization",
   "name": "Claret International School",
   "url": "https://claretschools.xo.je",
-  "logo": "/assets/img/logo.png",
+  "logo": "<?= e(asset('/assets/img/logo.png')) ?>",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Plot 700, Gitto Street, Mabushi",
@@ -56,13 +56,13 @@
 
 <!-- Favicon Suite -->
 <!-- <link rel="icon" type="image/svg+xml" href="/favicon.svg"> -->
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-<link rel="shortcut icon" href="/favicon.ico">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="<?= e(asset('/favicon-32x32.png')) ?>">
+<link rel="icon" type="image/png" sizes="16x16" href="<?= e(asset('/favicon-16x16.png')) ?>">
+<link rel="shortcut icon" href="<?= e(asset('/favicon.ico')) ?>">
+<link rel="apple-touch-icon" sizes="180x180" href="<?= e(asset('/apple-touch-icon.png')) ?>">
 
 <!-- PWA & Mobile Web App Meta -->
-<link rel="manifest" href="/manifest.json">
+<link rel="manifest" href="<?= e(asset('/manifest.json')) ?>">
 <meta name="theme-color" content="#7B3046">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -73,7 +73,7 @@
 <script>
     if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {
-            navigator.serviceWorker.register('/sw.js').catch((err) => {
+            navigator.serviceWorker.register('<?= e(asset('/sw.js')) ?>').catch((err) => {
                 console.debug('[PWA] SW register skipped:', err);
             });
         });
@@ -86,7 +86,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
 <!-- Lucide Icons (Bundled Local UMD with full icon catalog) -->
-<script src="/assets/js/lucide.min.js"></script>
+<script src="<?= e(asset('/assets/js/lucide.min.js')) ?>"></script>
 <script>
     // Automatically render Lucide icons on DOM ready
     if (document.readyState === 'loading') {
@@ -103,7 +103,7 @@
 </script>
 
 <!-- Compiled Tailwind CSS for LMS Portal -->
-<link rel="stylesheet" href="/assets/css/portal.css?v=<?= file_exists(dirname(__DIR__, 4) . '/public/assets/css/portal.css') ? filemtime(dirname(__DIR__, 4) . '/public/assets/css/portal.css') : '1.0' ?>">
+<link rel="stylesheet" href="<?= e(asset('/assets/css/portal.css')) ?>?v=<?= file_exists(dirname(__DIR__, 4) . '/public/assets/css/portal.css') ? filemtime(dirname(__DIR__, 4) . '/public/assets/css/portal.css') : '1.0' ?>">
 
 <!-- Tailwind CSS CDN Fallback (Commented out in production to eliminate console warnings)
 <script src="https://cdn.tailwindcss.com"></script>

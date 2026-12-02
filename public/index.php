@@ -117,6 +117,7 @@ try {
     $router->get('/dev/showcase', [\App\Controllers\Dev\ShowcaseController::class, 'index']);
 
     // Authenticated Routes
+    $router->get('/logout', [AuthController::class, 'logout']);
     $router->post('/logout', [AuthController::class, 'logout'], [AuthMiddleware::class, CsrfMiddleware::class]);
 
     $router->get('/profile', [\App\Controllers\ProfileController::class, 'show'], [AuthMiddleware::class]);

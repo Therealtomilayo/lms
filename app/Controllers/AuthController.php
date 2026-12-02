@@ -71,11 +71,13 @@ class AuthController extends Controller
             return $this->redirectWithErrors('/login', $result->errors, ['email' => $validated['email']]);
         }
 
-        // Check if there was an intended URL prior to login
+        // Check if there was an intended URL prior to login (never redirect to /logout)
         $intended = Session::get('_intended_url');
         if ($intended) {
             Session::remove('_intended_url');
-            return $this->redirect($intended);
+            if (!str_starts_with((string)$intended, '/logout')) {
+                return $this->redirect($intended);
+            }
         }
 
         return $this->redirect($result->data['redirect']);

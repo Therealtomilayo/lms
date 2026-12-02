@@ -410,7 +410,7 @@ class TranscriptService
             return rtrim($scheme . $_SERVER['HTTP_HOST'], '/');
         }
 
-        $appUrl = \App\Core\Config::get('APP_URL');
+        $appUrl = \App\Core\Config::get('app.url');
         if (!empty($appUrl)) {
             return rtrim((string)$appUrl, '/');
         }

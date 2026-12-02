@@ -32,7 +32,10 @@ class AuthMiddleware
             }
 
             Session::start();
-            Session::set('_intended_url', $request->getPath());
+            $path = $request->getPath();
+            if ($request->getMethod() === 'GET' && !in_array($path, ['/logout', '/login', '/auth/sso'], true)) {
+                Session::set('_intended_url', $path);
+            }
             Session::setFlash('error', 'Please log in to continue.');
 
             return Response::redirect('/login');
